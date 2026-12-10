@@ -6,4 +6,5 @@
 export const LANGUAGE_CONFIG: Record<string, { code: string; tts: string[] }> = {
   spanish: { code: 'es', tts: ['es-MX', 'es-US', 'es'] },
   german: { code: 'de', tts: ['de-DE', 'de'] },
+  french: { code: 'fr', tts: ['fr-FR', 'fr-CA', 'fr'] },
 }
